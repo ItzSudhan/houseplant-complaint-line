@@ -1,7 +1,7 @@
 """Write a neglected houseplant's one-line text to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "It's been a week. I've started leaning toward the sink like it owes me money."
+ENTRY = "You watered the fake plant in the bathroom twice this week. Twice. I'm not mad. I'm just turning brown."
 
 
 def main():
